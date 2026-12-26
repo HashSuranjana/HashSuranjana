@@ -1,32 +1,7 @@
- [![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)](#)
- <br>
-<h1 align="center">Hi 👋, I'm Hasitha Suranjana</h1>
-<h3 align="center">A passionate Software Developer from DownSouth Sri Lanka.</h3>
+# Hi, I'm Hasitha 👋
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=hashsuranjana&label=Profile%20views&color=0e75b6&style=flat" alt="hashsuranjana" /> </p>
-<!-- <div>
-<h3>My Contribution </h3>
- 
-![snake gif](https://github.com/HashSuranjana/HashSuranjana/blob/output/github-contribution-grid-snake-dark.svg)
+I'm a Software Engineer passionate about building modern web and mobile applications using JavaScript, TypeScript, React, Next.js, Node.js, and more.
 
- 
+🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/hasitha-suranjana-wijesinghe-b3b64a244)
 
-</div> -->
-
-<h3 align="left">Connect with me:</h3><br>
-<p align="center">
-<br>
-<a href="https://web.facebook.com/hasithasuranjana.wijesinghe" target=_blank><img src="https://img.shields.io/badge/facebook-%231877F2.svg?&style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>&nbsp;
-<a href="https://www.instagram.com/hashx_wijesinghe/"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/hasitha-suranjana-wijesinghe-b3b64a244" ><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
-<a href="mailto:hasithasuranjana12@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>&nbsp;
-<!-- <a href="#"><img alt="Website" src="https://img.shields.io/website?style=for-the-badge&up_message=portfolio&url=https%3A%2F%2Fkkvanonymous.github.io%2F"></a> -->
-</p>
-<br><br>
-
-<h3 align="left">Languages and Tools:</h3><br>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=python,java,mysql,kotlin,typescript,javascript,php,cpp,laravel,html,css" />
-    <img src="https://skillicons.dev/icons?i=react,next,sass,flutter,postgresql,prisma,postman,github,figma,git,firebase,swift" /><br>
-    
-</div>
+Thanks for visiting my profile! 😊
